@@ -1,0 +1,15 @@
+# derleme çıktısı
+derle/
+*.apk
+*.idsig
+
+# imza anahtarı: asla paylaşma
+*.p12
+*.jks
+*.keystore
+*.sifre
+
+# denemeler
+node_modules/
+test/*.png
+test/readme/

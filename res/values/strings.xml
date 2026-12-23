@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Repo Akışı</string>
+    <string name="acilamadi">Bunu açacak bir uygulama bulunamadı</string>
+    <string name="webview_yok">Uygulama Android System WebView ile çalışır. Play Store\'dan yükleyip ya da güncelleyip tekrar aç.</string>
+</resources>

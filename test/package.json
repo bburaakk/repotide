@@ -1,10 +1,10 @@
 {
-  "name": "repo-akisi-test",
+  "name": "repo-flow-tests",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node dene.mjs && node durum.mjs",
-    "ogrenme": "node ogren.mjs"
+    "test": "node feed.test.mjs && node states.test.mjs",
+    "learning": "node learning.mjs"
   },
   "devDependencies": {
     "playwright": "^1.63.0",

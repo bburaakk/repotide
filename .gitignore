@@ -1,15 +1,15 @@
-# derleme çıktısı
-derle/
+# build output
+build/
 *.apk
 *.idsig
 
-# imza anahtarı: asla paylaşma
+# signing key: never share it
 *.p12
 *.jks
 *.keystore
-*.sifre
+*.password
 
-# denemeler
+# tests
 node_modules/
 test/*.png
-test/readme/
+test/readmes/

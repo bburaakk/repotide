@@ -1,4 +1,4 @@
-Repo Akışı şu açık kaynak parçaları kullanır.
+Repo Flow uses these open source components.
 
 
 ======== marked ========

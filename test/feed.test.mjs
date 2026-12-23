@@ -36,7 +36,7 @@ check('code inside a README never runs', await run(() => window.ATTACKED) === un
 
 /* Links out of the app */
 await run(() => { current.el.querySelector('[data-action=share]').click(); current.el.querySelector('[data-action=github]').click(); });
-check('Share and GitHub hand over the right addresses', await run(() => left.length === 2 && left[0].startsWith('repoflow://share?text=') && left[1] === 'https://github.com/axios/axios'));
+check('Share and GitHub hand over the right addresses', await run(() => left.length === 2 && left[0].startsWith('repotide://share?text=') && left[1] === 'https://github.com/axios/axios'));
 
 /* Saved list */
 await run(() => { for (const card of cards.slice(3, 7)) toggleSaved(card.repo); }); await wait(2000);

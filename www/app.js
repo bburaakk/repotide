@@ -1,5 +1,5 @@
 'use strict';
-/* Repo Flow: browse GitHub repos in a full-screen, vertically scrolling feed. */
+/* Repotide: browse GitHub repos in a full-screen, vertically scrolling feed. */
 
 const IN_APP = location.hostname === 'appassets.androidplatform.net';   // running inside the Android app
 const SVG = 'http://www.w3.org/2000/svg';
@@ -909,7 +909,7 @@ function toggleSaved(repo) {
 let leaveApp = url => { location.href = url; };   // the Android side catches this navigation
 function openUrl(url) { if (IN_APP) leaveApp(url); else window.open(url, '_blank', 'noopener'); }
 function share(text) {
-  if (IN_APP) leaveApp('repoflow://share?text=' + encodeURIComponent(text));
+  if (IN_APP) leaveApp('repotide://share?text=' + encodeURIComponent(text));
   else if (navigator.share) navigator.share({ text }).catch(() => {});
   else if (navigator.clipboard) navigator.clipboard.writeText(text).then(() => toast('Copied'), () => {});
 }

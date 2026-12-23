@@ -1,4 +1,4 @@
-package app.repoflow;
+package app.repotide;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
@@ -255,7 +255,7 @@ public class MainActivity extends Activity {
         @SuppressWarnings("deprecation")
         public boolean shouldOverrideUrlLoading(WebView view, String address) {
             Uri url = Uri.parse(address);
-            if ("repoflow".equals(url.getScheme())) {
+            if ("repotide".equals(url.getScheme())) {
                 String text = "share".equals(url.getHost()) ? url.getQueryParameter("text") : null;
                 if (text != null) {
                     share(text);

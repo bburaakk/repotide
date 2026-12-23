@@ -1,4 +1,4 @@
-# Repo Flow
+# Repotide
 
 An Android app for browsing GitHub repos in a full-screen, vertical feed. Swipe up for the next repo. Its README scrolls by itself while you look.
 
@@ -8,7 +8,7 @@ An Android app for browsing GitHub repos in a full-screen, vertical feed. Swipe 
 
 ## Install
 
-1. On your phone, open [Releases](https://github.com/bburaakk/repo-flow/releases) and download the latest APK.
+1. On your phone, open [Releases](../../releases) and download the latest APK.
 2. Open the file. If Android asks, allow installs from this source. It may warn that it doesn't know the developer, because the app doesn't come from the Play Store.
 
 Works on Android 7 and later.
@@ -43,7 +43,7 @@ sudo apt install aapt zipalign apksigner dalvik-exchange libandroid-23-java open
 ./build.sh
 ```
 
-The result is `build/RepoFlow.apk`.
+The result is `build/Repotide.apk`.
 
 The first build creates your own signing key (`keystore.p12` and `keystore.password`). Keep both and don't share them: Android only installs an update over a build signed with the same key. `.gitignore` keeps them out of the repo.
 

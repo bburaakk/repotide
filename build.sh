@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds the APK: build/RepoFlow.apk
+# Builds the APK: build/Repotide.apk
 # Needs (Ubuntu 24.04): aapt zipalign apksigner dalvik-exchange libandroid-23-java openjdk-21-jdk-headless zip
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -20,9 +20,9 @@ zipalign -f -p 4 build/unsigned.apk build/aligned.apk
 if [ ! -f "$KEYSTORE" ]; then
   echo "Creating a signing key: $KEYSTORE (keep it: updates only install over builds signed with the same key)"
   (umask 077; head -c 24 /dev/urandom | base64 | tr -d '/+=\n' > "$PASSWORD_FILE")
-  keytool -genkeypair -keystore "$KEYSTORE" -storetype PKCS12 -storepass:file "$PASSWORD_FILE" -alias repoflow \
-    -keyalg RSA -keysize 2048 -validity 12000 -dname "CN=Repo Flow"
+  keytool -genkeypair -keystore "$KEYSTORE" -storetype PKCS12 -storepass:file "$PASSWORD_FILE" -alias repotide \
+    -keyalg RSA -keysize 2048 -validity 12000 -dname "CN=Repotide"
 fi
-apksigner sign --ks "$KEYSTORE" --ks-pass "file:$PASSWORD_FILE" --ks-key-alias repoflow --min-sdk-version 24 \
-  --out build/RepoFlow.apk build/aligned.apk
-ls -l build/RepoFlow.apk
+apksigner sign --ks "$KEYSTORE" --ks-pass "file:$PASSWORD_FILE" --ks-key-alias repotide --min-sdk-version 24 \
+  --out build/Repotide.apk build/aligned.apk
+ls -l build/Repotide.apk

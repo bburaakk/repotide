@@ -1,5 +1,5 @@
 {
-  "name": "repo-flow-tests",
+  "name": "repotide-tests",
   "private": true,
   "type": "module",
   "scripts": {

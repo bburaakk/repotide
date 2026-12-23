@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Repo Flow</string>
+    <string name="app_name">Repotide</string>
     <string name="no_app_found">No app found to open this</string>
-    <string name="webview_missing">Repo Flow needs Android System WebView. Install or update it from the Play Store, then open the app again.</string>
+    <string name="webview_missing">Repotide needs Android System WebView. Install or update it from the Play Store, then open the app again.</string>
 </resources>

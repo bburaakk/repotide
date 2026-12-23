@@ -6,6 +6,13 @@ GitHub repolarını tam ekran, dikey kaydırarak gezdiren Android uygulaması. Y
 
 *Ekranlardaki avatarlar ve yıldız sayıları örnektir.*
 
+## Kurulum
+
+1. Telefonundan [Releases](https://github.com/bburaakk/repo-flow/releases) sayfasına girip en yeni RepoAkisi.apk dosyasını indir ve aç.
+2. Android sorarsa bu kaynaktan yüklemeye izin ver. Uygulama Play Store'dan gelmediği için geliştiriciyi tanımadığını söyleyebilir.
+
+Android 7 ve üstünde çalışır.
+
 ## Neler var
 
 - **Dört sekme:** Karışık, Yeni (son günlerde açılıp en çok yıldız toplayanlar), Efsane (tüm zamanların en çok yıldız alanları), Az bilinen.
@@ -36,7 +43,7 @@ sudo apt install aapt zipalign apksigner dalvik-exchange libandroid-23-java open
 ./derle.sh
 ```
 
-APK `derle/RepoAkisi.apk` olarak çıkar, Android 7 ve üstüne kurulur.
+APK `derle/RepoAkisi.apk` olarak çıkar.
 
 İlk derlemede sana ait bir imza anahtarı üretilir (`anahtar.p12` ve `anahtar.sifre`). İkisini de sakla ve paylaşma: yeni sürümler ancak aynı anahtarla eskisinin üzerine kurulur. `.gitignore` bunları repodan uzak tutar.
 
@@ -70,7 +77,11 @@ npm test
 
 GitHub girişsiz aramayı dakikada 10 istekle sınırlar. Uygulama sınıra gelince kısa bir mola kartı gösterir ve kendiliğinden sürer.
 
-## Kullanılan açık kaynak parçalar
+## Lisans
+
+Bu projenin kodu [MIT lisansı](LICENSE) ile paylaşılıyor. Aşağıdaki parçalar kendi lisanslarını korur.
+
+### Kullanılan açık kaynak parçalar
 
 [marked](https://github.com/markedjs/marked), [DOMPurify](https://github.com/cure53/DOMPurify), [Archivo](https://github.com/Omnibus-Type/Archivo) yazı tipi, dil renkleri için [linguist](https://github.com/github-linguist/linguist), emoji adları için [gemoji](https://github.com/github/gemoji). Lisans metinleri [`www/lisanslar.txt`](www/lisanslar.txt) dosyasında.
 

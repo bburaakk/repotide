@@ -8,7 +8,7 @@ GitHub repolarını tam ekran, dikey kaydırarak gezdiren Android uygulaması. Y
 
 ## Kurulum
 
-1. Telefonundan [Releases](https://github.com/bburaakk/repo-flow/releases) sayfasına girip en yeni RepoAkisi.apk dosyasını indir ve aç.
+1. Telefonundan [Releases](https://github.com/bburaakk/repo-flow/releases) sayfasına girip en yeni APK dosyasını indir ve aç.
 2. Android sorarsa bu kaynaktan yüklemeye izin ver. Uygulama Play Store'dan gelmediği için geliştiriciyi tanımadığını söyleyebilir.
 
 Android 7 ve üstünde çalışır.

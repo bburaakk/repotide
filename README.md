@@ -74,6 +74,4 @@ GitHub girişsiz aramayı dakikada 10 istekle sınırlar. Uygulama sınıra geli
 
 [marked](https://github.com/markedjs/marked), [DOMPurify](https://github.com/cure53/DOMPurify), [Archivo](https://github.com/Omnibus-Type/Archivo) yazı tipi, dil renkleri için [linguist](https://github.com/github-linguist/linguist), emoji adları için [gemoji](https://github.com/github/gemoji). Lisans metinleri [`www/lisanslar.txt`](www/lisanslar.txt) dosyasında.
 
-Fikir [gittok.dev](https://gittok.dev) gibi web uygulamalarından esinlendi, kod ve tasarım sıfırdan yazıldı.
-
 Bu proje GitHub'ın resmî uygulaması değildir.
